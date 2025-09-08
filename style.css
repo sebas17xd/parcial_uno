@@ -229,3 +229,16 @@ body {
     width: 90%;
   }
 }
+
+.region-img {
+  text-align: center; /* Centra el contenido */
+  margin: 20px 0;
+}
+
+.region-img img {
+  max-width: 80%;  /* Para que no se deforme en pantallas pequeñas */
+  height: auto;
+  border-radius: 12px; /* Opcional, esquinas redondeadas */
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2); /* Opcional, sombra estética */
+}
+
